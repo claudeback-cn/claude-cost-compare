@@ -1,10 +1,20 @@
 # claude-cost-compare
 
+<p>
+  <a href="https://claudeback.cn/tools/subscription-vs-api?utm_source=github&utm_campaign=cost-badge"><img src="https://img.shields.io/badge/在线网页版计算器-claudeback.cn-1f6feb" alt="在线网页版计算器"></a>
+  <a href="https://claudeback.cn/?utm_source=github&utm_campaign=cost-badge#compare"><img src="https://img.shields.io/badge/人民币开通-Pro_%2F_Max-d97757" alt="人民币开通 Pro / Max"></a>
+  <img src="https://img.shields.io/badge/Node.js-≥18_零依赖-2ea44f" alt="Node.js >= 18 零依赖">
+</p>
+
 **纯本地只读的 Claude Code 用量与订阅/API 成本对照 CLI（零依赖，不上传任何数据）。**
 
 你在 Claude Code 里用 `/cost` 或 `ccusage` 只能看到按 API 算出来的数字，还是很难判断到底该用 **Pro（$20/月）**、**Max（$100/月）**、**Ultra（$200/月）**，还是直接切 **按量 API**。
 
 这个小脚本直接扫描本机 `~/.claude/projects/**/*.jsonl`，把每条记录按 Anthropic 官方最新的 **5 项计费口径（普通输入 / 5 分钟缓存写 1.25× / 1 小时缓存写 2× / 缓存读取 0.05×～0.1× / 输出）** 拆开算清，再按 **5 小时滚动窗口** 列出你的最高负荷时段，方便和官方订阅月费直接对照。
+
+> [!TIP]
+> - 🧮 **免跑脚本在线算账（支持自填汇率 / 税费 / 用量积分）**：[claudeback.cn/tools/subscription-vs-api](https://claudeback.cn/tools/subscription-vs-api?utm_source=github&utm_campaign=cost-compare-top)
+> - 💳 **算完发现订阅更省，但没有海外信用卡？** 可在 [claudeback.cn](https://claudeback.cn/?utm_source=github&utm_campaign=cost-compare-top#compare) 用人民币开通独立官方 Pro / Max 账号（对话直连 Anthropic，不经中转，详见 [隐私边界说明](https://claudeback.cn/about?utm_source=github&utm_campaign=cost-compare-top)）
 
 ## 快速运行（Node.js ≥ 18，零依赖）
 
