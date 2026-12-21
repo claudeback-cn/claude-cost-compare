@@ -1,0 +1,26 @@
+{
+  "name": "claude-cost-compare",
+  "version": "1.0.0",
+  "description": "Zero-dependency local CLI to analyze Claude Code JSONL logs with 5-tier prompt caching costs and compare against Pro, Max, and Ultra subscriptions.",
+  "type": "module",
+  "bin": {
+    "claude-cost-compare": "./bin/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/analyzer.test.mjs",
+    "start": "node bin/cli.mjs"
+  },
+  "keywords": [
+    "claude-code",
+    "claude",
+    "anthropic",
+    "token-usage",
+    "cost-calculator",
+    "prompt-caching",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
