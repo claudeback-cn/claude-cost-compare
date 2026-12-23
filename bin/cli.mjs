@@ -78,4 +78,4 @@ for (const p of report.plans) {
 console.log('\n进一步交互式核对（自填汇率/税费/额外用量积分）：');
 console.log('  计算器：https://claudeback.cn/tools/subscription-vs-api?utm_source=cli&utm_campaign=cost-compare');
 console.log('  档位表：https://claudeback.cn/claude/plans?utm_source=cli&utm_campaign=cost-compare');
-console.log('  人民币开通 Pro/Max（免海外卡、独立官号直连）：https://claudeback.cn/?utm_source=cli&utm_campaign=cost-compare#compare\n');
+console.log('  人民币开通 Pro/Max/Ultra（免海外卡、独立官号直连）：https://claudeback.cn/?utm_source=cli&utm_campaign=cost-compare#compare\n');
