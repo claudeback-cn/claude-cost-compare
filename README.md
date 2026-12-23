@@ -2,7 +2,7 @@
 
 <p>
   <a href="https://claudeback.cn/tools/subscription-vs-api?utm_source=github&utm_campaign=cost-badge"><img src="https://img.shields.io/badge/在线网页版计算器-claudeback.cn-1f6feb" alt="在线网页版计算器"></a>
-  <a href="https://claudeback.cn/?utm_source=github&utm_campaign=cost-badge#compare"><img src="https://img.shields.io/badge/人民币开通-Pro_%2F_Max-d97757" alt="人民币开通 Pro / Max"></a>
+  <a href="https://claudeback.cn/?utm_source=github&utm_campaign=cost-badge#compare"><img src="https://img.shields.io/badge/人民币开通-Pro_%2F_Max_%2F_Ultra-d97757" alt="人民币开通 Pro / Max / Ultra"></a>
   <img src="https://img.shields.io/badge/Node.js-≥18_零依赖-2ea44f" alt="Node.js >= 18 零依赖">
 </p>
 
@@ -14,7 +14,7 @@
 
 > [!TIP]
 > - 🧮 **免跑脚本在线算账（支持自填汇率 / 税费 / 用量积分）**：[claudeback.cn/tools/subscription-vs-api](https://claudeback.cn/tools/subscription-vs-api?utm_source=github&utm_campaign=cost-compare-top)
-> - 💳 **算完发现订阅更省，但没有海外信用卡？** 可在 [claudeback.cn](https://claudeback.cn/?utm_source=github&utm_campaign=cost-compare-top#compare) 用人民币开通独立官方 Pro / Max 账号（对话直连 Anthropic，不经中转，详见 [隐私边界说明](https://claudeback.cn/about?utm_source=github&utm_campaign=cost-compare-top)）
+> - 💳 **算完发现订阅更省，但没有海外信用卡？** 可在 [claudeback.cn](https://claudeback.cn/?utm_source=github&utm_campaign=cost-compare-top#compare) 用人民币开通独立官方 Pro / Max / Ultra 账号（对话直连 Anthropic，不经中转，详见 [隐私边界说明](https://claudeback.cn/about?utm_source=github&utm_campaign=cost-compare-top)）
 
 ## 快速运行（Node.js ≥ 18，零依赖）
 
